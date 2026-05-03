@@ -1,0 +1,9 @@
+Project 1 : Healthcare Premium Predictor
+
+Learning Type: Supervised Learning
+
+Sub-Category: Regression
+
+Algorithm Used: Linear Regression
+
+Goal: A Simple machine learning web app that predicts healthcare insurance premium based on user inputs like age ,BMI, and smoking status.
